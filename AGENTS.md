@@ -1,9 +1,9 @@
 # Project Commands
 
-Run local Postgres with Colima/Docker and apply migrations:
+Run local Postgres with Docker and apply migrations:
 
 ```sh
-colima start --cpu 2 --memory 4 --disk 20 --runtime docker
+docker info >/dev/null 2>&1
 npm run db:up
 npm run db:migrate:local
 npm run db:seed:local

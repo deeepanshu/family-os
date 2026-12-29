@@ -64,10 +64,10 @@ Install dependencies:
 npm install
 ```
 
-Start lightweight local Docker with Colima:
+Ensure Docker is running:
 
 ```sh
-colima start --cpu 2 --memory 4 --disk 20 --runtime docker
+docker info >/dev/null 2>&1
 ```
 
 Start local Postgres and apply migrations:
