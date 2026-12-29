@@ -1,6 +1,6 @@
 # Project Commands
 
-Run local Postgres with Docker (ensure OrbStack is running on macOS or Docker Engine on Debian) and apply migrations:
+Run local Postgres with Docker and apply migrations:
 
 ```sh
 docker info >/dev/null 2>&1

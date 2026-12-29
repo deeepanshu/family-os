@@ -64,7 +64,7 @@ Install dependencies:
 npm install
 ```
 
-Ensure Docker is running (OrbStack on macOS via `orbctl start`, or Docker Engine on Debian):
+Ensure Docker is running:
 
 ```sh
 docker info >/dev/null 2>&1
